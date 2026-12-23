@@ -2,6 +2,8 @@
 
 Paste a post. Get its claims checked against primary sources.
 
+**Live demo:** https://mrjiangl.github.io/claimcheck/
+
 Viral posts promise free credits, free cards and free everything.
 ClaimCheck extracts the checkable claims, verifies each one against
 official sources, and tells you what's true, what's exaggerated,
