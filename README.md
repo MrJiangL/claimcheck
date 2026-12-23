@@ -11,8 +11,8 @@ and what to do next.
 
 - Claim extraction and reasoning powered by Grok
 - Every verdict links to a primary source
-- Built in public by [Lynn](https://x.com/lynn1c0), a senior frontend
-  developer building AI workflows for complex B-end systems
+- Built in public by [Lynn](https://x.com/lynn1c0), a full-stack
+  builder shipping AI products end to end
 
 ## Try it
 
